@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农资采购招投标商机雷达"
+display_name_en: "Agricultural Inputs Procurement Opportunity Radar"
+short_description: "查询种子种苗、肥料、农药、农膜、育苗基质及组合农资采购商机"
+description: "查询种植业农资采购线索，按实际采购活动和品类证据覆盖种子种苗、肥料土壤调理、农药生防、农膜、育苗物资及组合包，区分明确命中、待核验农业物资、专项设备服务与农机、饲料兽药、农产品、工程和泛物资噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $agricultural-inputs-procurement-radar 查询农资采购商机，并保留品类、用途作物、规格配方、数量单位、包装批次、交货验收、资质和金额口径。"
+examples_zh:
+  - "查全国近30天农资采购项目，先看第1页。"
+  - "查河南春耕种子、肥料、农药和农膜组合采购商机。"
+  - "分析近6个月农资采购中标线索，说明品类、规格、数量、交货、验收和金额口径。"
+examples_en:
+  - "Find nationwide agricultural input procurement opportunities from the past 30 days, starting with page one."
+  - "Find spring-farming procurement opportunities for seeds, fertilizers, pesticides and agricultural films in Henan."
+  - "Analyze six months of agricultural input awards by category, specification, quantity, delivery, acceptance and amount basis."
+interface:
+  display_name: "农资采购招投标商机雷达"
+  short_description: "查询种子种苗、肥料、农药、农膜、育苗基质及组合农资采购商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $agricultural-inputs-procurement-radar 查询农资采购商机。"
